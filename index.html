@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="w9BNs0yFcbSpqfUbAaEIJEyzbjMowH7Mzi9ChBxNhtc" />
   <title>GAME NEST | 생각을 키우는 게임들의 둥지</title>
-  <meta name="description" data-i18n-attr="content:meta_desc" content="GAME NEST는 생각하는 재미를 만드는 인디게임 팀입니다. 네코네코로직, SSSSnake, StoneShift.">
+  <meta name="description" data-i18n-attr="content:meta_desc" content="GAME NEST는 생각하는 재미를 만드는 인디게임 팀입니다. 네코네코로직, SSSSnake, StoneShift, 냥금술사.">
   <meta name="theme-color" content="#fbfbf8">
   <meta property="og:type" content="website">
   <meta property="og:title" content="GAME NEST">
@@ -89,12 +89,13 @@
     .hero-art { position: relative; aspect-ratio: 1; }
     .hero-art .blob { position: absolute; inset: 6%; border-radius: 42% 58% 55% 45% / 50% 45% 55% 50%; background: linear-gradient(135deg, var(--green-soft), var(--orange-soft)); }
     .hero-art .icon {
-      position: absolute; width: 38%; border-radius: 22%; box-shadow: var(--shadow); background: #fff;
+      position: absolute; width: 36%; border-radius: 22%; box-shadow: var(--shadow); background: #fff;
       animation: bob 5s ease-in-out infinite;
     }
-    .hero-art .i1 { left: 6%; top: 32%; transform: rotate(-6deg); animation-delay: -1.7s; }
-    .hero-art .i2 { right: 16%; bottom: 6%; transform: rotate(5deg); animation-delay: -3.4s; }
-    .hero-art .i3 { right: 6%; top: 8%; transform: rotate(4deg); }
+    .hero-art .i4 { left: 8%; top: 6%; transform: rotate(-5deg); }
+    .hero-art .i3 { right: 6%; top: 14%; transform: rotate(4deg); animation-delay: -1.2s; }
+    .hero-art .i1 { left: 10%; bottom: 12%; transform: rotate(-6deg); animation-delay: -2.5s; }
+    .hero-art .i2 { right: 8%; bottom: 4%; transform: rotate(5deg); animation-delay: -3.7s; }
     @keyframes bob { 50% { translate: 0 -10px; } }
 
     /* sections */
@@ -201,6 +202,7 @@
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="blob"></div>
+        <img class="icon i4" src="https://play-lh.googleusercontent.com/7CsZbzRWXxDKSe9RyxWtraWgB7yV7arrOtfycJy6CaRG72jKcmLRHrH76U4sXiApTbnKoSZwINjbj_4Vwu3wJQ=w240-h240" alt="">
         <img class="icon i3" src="https://play-lh.googleusercontent.com/X767SgBH_fnAs985dLLWcM5zbdZn7bVE0QoWQSHnNzRpFbY4uVjpRdHNDrUTHmkk-lsBhh-rsb1TdnkLRrt72g=w240-h240" alt="">
         <img class="icon i1" src="https://play-lh.googleusercontent.com/E_3UEvSzYVsjE_nVv9Paeyr6pgh9ImP0jMMCC81764Lx7NuZWTctNeiFvNJhhZ8VbHrOkjS4Px68GczntBLX=w240-h240" alt="">
         <img class="icon i2" src="https://play-lh.googleusercontent.com/NzLYmVGjhTgTZx4oeLzZE9e2Vz4Ktd4vYKhZlX6G_s7zVeEtaH2HvHVYn-yZsMIFf9x7UlqYzzkF_qHWQnieJg=w240-h240" alt="">
@@ -212,7 +214,7 @@
         <div class="sec-head">
           <span class="eyebrow">ABOUT US</span>
           <h2 data-i18n="about_title">쉽게 시작하고, 깊이 빠져드는 게임</h2>
-          <p data-i18n="about_desc">퍼즐부터 보드게임까지, GAME NEST는 생각하는 즐거움을 전합니다.</p>
+          <p data-i18n="about_desc">퍼즐부터 보드게임, 디펜스까지, GAME NEST는 생각하는 즐거움을 전합니다.</p>
         </div>
         <div class="about-grid">
           <div class="card">
@@ -245,6 +247,29 @@
         <article class="game">
           <div class="game-info">
             <div class="game-title">
+              <img src="https://play-lh.googleusercontent.com/7CsZbzRWXxDKSe9RyxWtraWgB7yV7arrOtfycJy6CaRG72jKcmLRHrH76U4sXiApTbnKoSZwINjbj_4Vwu3wJQ=w240-h240" alt="냥금술사 아이콘" data-i18n-attr="alt:meow_icon">
+              <div>
+                <div class="tagline">PACK THE BAG. HOLD THE LINE.</div>
+                <h3 data-i18n="meow_name">냥금술사</h3>
+              </div>
+            </div>
+            <ul class="tags" data-i18n="meow_tags"><li>디펜스</li><li>가방 퍼즐</li><li>픽셀 아트</li></ul>
+            <p data-i18n="meow_desc">마법 고양이의 가방에 무기를 채워 몰려오는 몬스터를 막아내세요. 모양이 제각각인 아이템을 돌려 빈칸 없이 배치하고, 같은 아이템을 합성해 더 강하게 키우는 2D 픽셀 디펜스 게임입니다.</p>
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.gamenest.meowgician" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 2.3 13.4 12l-9.8 9.7A1.5 1.5 0 0 1 3 20.5v-17c0-.5.2-.9.6-1.2Z"/><path fill="#fbbc04" d="m18.3 9.5 2.9 1.7c.9.5.9 1.6 0 2.1l-2.9 1.7-2.6-2.7 2.6-2.8Z"/><path fill="#ea4335" d="m14.6 13.2 2.4 2.4-11 6.3 8.6-8.7Z"/><path fill="#4285f4" d="M6 2.1l11 6.3-2.4 2.4L6 2.1Z"/></svg>
+              <span><small data-i18n="download">다운로드하기</small><strong>Google Play</strong></span>
+            </a>
+          </div>
+          <div class="shots">
+            <img loading="lazy" src="https://play-lh.googleusercontent.com/vyGmxGrwiA6PkREj0-8XtvL9B2W7NC7bY46v6TRLIcyWbNYn0xwJAK_diSRRdkTqZGxU4dX83HoSUNa2POrP8c8=h640" alt="냥금술사 스크린샷 1" data-i18n-attr="alt:meow_shot1">
+            <img loading="lazy" src="https://play-lh.googleusercontent.com/sPeqpanCUdFEtU1uXiIL6v12ZDHtfyp77DpmSbYU_ERRFGj1HAJpm6WtY3VL1pd_pjoRfZcNtyxrK36IU81D71g=h640" alt="냥금술사 스크린샷 2" data-i18n-attr="alt:meow_shot2">
+            <img loading="lazy" src="https://play-lh.googleusercontent.com/_DznuMugKEE6qeb7HVA3rmmgPtJqT0WfraRwqydWUfeCxkHaSILnzLa8EOw2_kyFt_xKLoePJkKEhx5Fmfdt=h640" alt="냥금술사 스크린샷 3" data-i18n-attr="alt:meow_shot3">
+          </div>
+        </article>
+
+        <article class="game reverse">
+          <div class="game-info">
+            <div class="game-title">
               <img src="https://play-lh.googleusercontent.com/X767SgBH_fnAs985dLLWcM5zbdZn7bVE0QoWQSHnNzRpFbY4uVjpRdHNDrUTHmkk-lsBhh-rsb1TdnkLRrt72g=w240-h240" alt="StoneShift 아이콘" data-i18n-attr="alt:stone_icon">
               <div>
                 <div class="tagline">ONE BOARD. EVER-SHIFTING RULES.</div>
@@ -266,7 +291,7 @@
           </div>
         </article>
 
-        <article class="game reverse">
+        <article class="game">
           <div class="game-info">
             <div class="game-title">
               <img src="https://play-lh.googleusercontent.com/NzLYmVGjhTgTZx4oeLzZE9e2Vz4Ktd4vYKhZlX6G_s7zVeEtaH2HvHVYn-yZsMIFf9x7UlqYzzkF_qHWQnieJg=w240-h240" alt="SSSSnake 아이콘" data-i18n-attr="alt:snake_icon">
@@ -290,7 +315,7 @@
           </div>
         </article>
 
-        <article class="game">
+        <article class="game reverse">
           <div class="game-info">
             <div class="game-title">
               <img src="https://play-lh.googleusercontent.com/E_3UEvSzYVsjE_nVv9Paeyr6pgh9ImP0jMMCC81764Lx7NuZWTctNeiFvNJhhZ8VbHrOkjS4Px68GczntBLX=w240-h240" alt="네코네코로직 아이콘" data-i18n-attr="alt:neko_icon">
@@ -360,7 +385,7 @@
     window.I18N = {
       en: {
         title: 'GAME NEST | A nest for games that grow your mind',
-        meta_desc: 'GAME NEST is an indie game team crafting the joy of thinking. Neko Neko Logic, SSSSnake, StoneShift.',
+        meta_desc: 'GAME NEST is an indie game team crafting the joy of thinking. Neko Neko Logic, SSSSnake, StoneShift, Cat Alchemist.',
         og_desc: 'A nest for games that grow your mind. GAME NEST is an indie game team crafting the joy of thinking.',
         nav_label: 'Main menu',
         nav_about: 'About', nav_games: 'Games', nav_follow: 'News', nav_contact: 'Contact',
@@ -368,7 +393,7 @@
         hero_desc: 'GAME NEST is an indie game team crafting the joy of thinking.',
         hero_cta: 'See our games',
         about_title: 'Easy to start, hard to put down',
-        about_desc: 'From puzzles to board games, GAME NEST brings you the joy of thinking.',
+        about_desc: 'From puzzles to board games and defense, GAME NEST brings you the joy of thinking.',
         about1_t: 'The joy of thinking',
         about1_d: 'Simple rules, deep thinking. We capture the delight of finding your own answer and strategy.',
         about2_t: 'Easy for everyone',
@@ -391,6 +416,11 @@
         stone_tags: '<li>2-player</li><li>Board game</li><li>Shifting rules</li>',
         stone_desc: 'A 2-player board game where Connect-Four, Go, Reversi, and stone flicking take turns on a single board. Adapt your strategy to the ever-changing rules and outscore your opponent.',
         stone_shot1: 'StoneShift screenshot 1', stone_shot2: 'StoneShift screenshot 2', stone_shot3: 'StoneShift screenshot 3', stone_shot4: 'StoneShift screenshot 4',
+        meow_icon: 'Cat Alchemist icon',
+        meow_name: 'Cat Alchemist',
+        meow_tags: '<li>Defense</li><li>Bag puzzle</li><li>Pixel art</li>',
+        meow_desc: 'Fill the magic cat’s bag with weapons and hold off the swarming monsters. Rotate oddly shaped items to fill every slot, and merge matching items to make them stronger in this 2D pixel defense game.',
+        meow_shot1: 'Cat Alchemist screenshot 1', meow_shot2: 'Cat Alchemist screenshot 2', meow_shot3: 'Cat Alchemist screenshot 3',
         follow_title: 'Stay up to date',
         follow_desc: 'Be the first to hear about development and updates.',
         follow_play: 'GAME NEST developer page',
@@ -400,7 +430,7 @@
       },
       ja: {
         title: 'GAME NEST | 考える力を育てるゲームの巣',
-        meta_desc: 'GAME NESTは考える楽しさを作るインディーゲームチームです。ネコネコロジック、SSSSnake、StoneShift。',
+        meta_desc: 'GAME NESTは考える楽しさを作るインディーゲームチームです。ネコネコロジック、SSSSnake、StoneShift、ニャン金術師。',
         og_desc: '考える力を育てるゲームの巣。GAME NESTは考える楽しさを作るインディーゲームチームです。',
         nav_label: 'メインメニュー',
         nav_about: '紹介', nav_games: 'ゲーム', nav_follow: 'お知らせ', nav_contact: 'お問い合わせ',
@@ -408,7 +438,7 @@
         hero_desc: 'GAME NESTは考える楽しさを作るインディーゲームチームです。',
         hero_cta: 'ゲームを見る',
         about_title: 'すぐに始められて、気づけば夢中になるゲーム',
-        about_desc: 'パズルからボードゲームまで、GAME NESTは考える楽しさをお届けします。',
+        about_desc: 'パズルからボードゲーム、ディフェンスまで、GAME NESTは考える楽しさをお届けします。',
         about1_t: '考える楽しさ',
         about1_d: 'ルールはシンプルに、考えどころは奥深く。自分で答えや戦略を見つける瞬間の喜びを詰め込みました。',
         about2_t: '誰でも気軽に',
@@ -431,6 +461,11 @@
         stone_tags: '<li>2人対戦</li><li>ボードゲーム</li><li>変わるルール</li>',
         stone_desc: '四目並べ、囲碁、リバーシ、おはじきが1つの盤上で入れ替わる2人用ボードゲーム。次々と変わるルールに合わせて戦略を立て、相手より多くの得点を獲得しましょう。',
         stone_shot1: 'StoneShiftのスクリーンショット1', stone_shot2: 'StoneShiftのスクリーンショット2', stone_shot3: 'StoneShiftのスクリーンショット3', stone_shot4: 'StoneShiftのスクリーンショット4',
+        meow_icon: 'ニャン金術師のアイコン',
+        meow_name: 'ニャン金術師',
+        meow_tags: '<li>ディフェンス</li><li>バッグパズル</li><li>ドット絵</li>',
+        meow_desc: '魔法ネコのバッグに武器を詰めて、押し寄せるモンスターを食い止めましょう。形がバラバラなアイテムを回して隙間なく並べ、同じアイテムを合成して強くしていく2Dドット絵ディフェンスゲームです。',
+        meow_shot1: 'ニャン金術師のスクリーンショット1', meow_shot2: 'ニャン金術師のスクリーンショット2', meow_shot3: 'ニャン金術師のスクリーンショット3',
         follow_title: '最新情報はこちら',
         follow_desc: '開発の様子やアップデート情報をいち早くお届けします。',
         follow_play: 'GAME NEST デベロッパーページ',
